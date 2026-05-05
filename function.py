@@ -71,6 +71,13 @@ def getCid(BV, cookies):
     }
     return MyRequest(APIurl, params, cookies)
 
+def getVideoView(BV, cookies):
+    APIurl = 'https://api.bilibili.com/x/web-interface/wbi/view'
+    params = {
+        'bvid': BV,
+    }
+    return MyRequest(APIurl, params, cookies)
+
 def CalOR(a,b): #OR运算 二进制属性位 
     return a|b
 

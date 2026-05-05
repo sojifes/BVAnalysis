@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BV Analysis · Bilibili 视频直链解析</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="bg-gradient" aria-hidden="true"></div>
+  <div class="bg-grain" aria-hidden="true"></div>
+
+  <main class="container">
+    <header class="hero">
+      <div class="logo-mark">BV</div>
+      <h1>BV <span class="accent">Analysis</span></h1>
+      <p class="subtitle">粘贴 Bilibili 视频链接 / BV 号 · 自动识别分 P 与合集</p>
+    </header>
+
+    <section class="search-card">
+      <div class="search-row">
+        <input id="input" type="text"
+               placeholder="例如: https://www.bilibili.com/video/BV1xx411c7mu  或  BV1xx411c7mu"
+               autocomplete="off" spellcheck="false" autocapitalize="off">
+        <button id="parse-btn" type="button">
+          <span class="btn-label">解析</span>
+        </button>
+      </div>
+      <div id="hint" class="hint" aria-live="polite"></div>
+    </section>
+
+    <section id="result" aria-live="polite"></section>
+  </main>
+
+  <footer class="footer">
+    <span>API 来自</span>
+    <a href="https://github.com/SocialSisterYi/bilibili-API-collect" target="_blank" rel="noopener">bilibili-API-collect</a>
+  </footer>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+# Build artifacts
+*.zip
+icon.ico
+dist/
+build/
+*.spec
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local config that may carry credentials (keep the empty template at data.json)
+client/config.json
